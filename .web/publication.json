@@ -1,0 +1,47 @@
+{
+  "format": "victordev.publication",
+  "schema": 1,
+  "project_id": "ffdb9aa0-af14-4b01-9018-7d6fbabb6c39",
+  "name": "PortWaver",
+  "slug": "PortWaver",
+  "repository_url": "https://github.com/CctrGy/PortWaver",
+  "website_url": "https://cctrgy.github.io/PortWaver/",
+  "maturity": "development",
+  "license": null,
+  "technologies": [
+    "Python",
+    "pySerial",
+    "pywebview",
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "default_locale": "es",
+  "locales": {
+    "es": {
+      "summary": "Terminal serie gráfica para descubrir puertos, observar datos y automatizar conversaciones con dispositivos.",
+      "overview": "content/es/overview.md",
+      "specs": "content/es/specs.md",
+      "installation": "content/es/installation.md"
+    }
+  },
+  "assets": {
+    "icon": "assets/icon.png",
+    "screenshots": []
+  },
+  "channels": {
+    "issues": "https://github.com/CctrGy/PortWaver/issues",
+    "discussions": null
+  },
+  "distribution": {
+    "releases_url": "https://github.com/CctrGy/PortWaver/releases",
+    "selected_release": null
+  },
+  "placement": {
+    "featured": false,
+    "fair": true
+  }
+}
